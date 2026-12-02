@@ -174,7 +174,7 @@ footer {
   }
 }
 
-@media (max-height: 850px) {
+@media (max-height: 680px) {
   .icon-invert {
     filter: invert(1) !important;
   }
