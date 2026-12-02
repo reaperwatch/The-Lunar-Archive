@@ -20,7 +20,7 @@
             text.appendChild(d);
           };
           add("rpc-name", `${TYPES[a.type] ?? ""} ${a.name}`.trim());
-          //add("rpc-line", a.details);
+          add("rpc-line", a.details);
           add("rpc-line", a.state);
           add("rpc-line", a.album);
           card.appendChild(text);
