@@ -151,7 +151,7 @@ footer {
   animation-delay: 1.8s;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 540px) {
   h1 {
     font-size: 1.8rem;
   }
@@ -168,7 +168,13 @@ footer {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 540px) {
+  .icon-invert {
+    filter: invert(1) !important;
+  }
+}
+
+@media (max-height: 850px) {
   .icon-invert {
     filter: invert(1) !important;
   }
