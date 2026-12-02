@@ -214,16 +214,16 @@ footer {
 }
 
 .rpc-line:nth-of-type(2) {
-  font-size: 0.85rem;
+  font-size: 1rem;
 }
 
 .rpc-line:nth-of-type(3) {
-  font-size: 0.85rem;
+  font-size: 1rem;
   opacity: 0.75;
 }
 
 .rpc-line:nth-of-type(4) {
-  font-size: 0.85rem;
+  font-size: 1rem;
   opacity: 0.50;
 }
 
