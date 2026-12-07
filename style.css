@@ -218,7 +218,7 @@ footer {
   max-width: 40%;
   max-height: 40%;
   border-radius: 30px !important;
-  border: 0.5px solid #090a0f;
+  border: 1px solid #090a0f;
 }
 
 .rpc-name {
