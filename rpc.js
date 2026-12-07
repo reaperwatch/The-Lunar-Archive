@@ -5,11 +5,21 @@
 
         function fillCard(card, a) {
           card.replaceChildren();
+          const art = document.createElement("div");
+          art.className = "rpc-art";
           if (a.largeImage && a.largeImage.startsWith("https://")) {
             const img = document.createElement("img");
             img.src = a.largeImage;
-            img.alt = "";
-            card.appendChild(img);
+            img.alt = "largeImage";
+            art.appendChild(img);
+            if (a.smallImage && a.smallImage.startsWith("https://")) {
+              const img = document.createElement("img");
+              img.className = "rpc-small";
+              img.src = a.smallImage;
+              img.alt = "smallImage";
+              art.appendChild(img);
+            }
+            card.appendChild(art);
           }
           const text = document.createElement("div");
           const add = (cls, t) => {
