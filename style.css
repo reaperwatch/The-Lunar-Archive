@@ -214,11 +214,11 @@ footer {
   position: absolute;
   object-fit: cover;
   right: -35px;
-  bottom: 20px;
-  max-width: 50%;
-  max-height: 50%;
+  bottom: 24px;
+  max-width: 45%;
+  max-height: 45%;
   border-radius: 30px !important;
-  border: 1px solid #090a0f;
+  border: 0.5px solid #090a0f;
 }
 
 .rpc-name {
