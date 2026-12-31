@@ -1,0 +1,1 @@
+document.getElementById("year").innerHTML = `&copy; ${new Date().getFullYear()} The Lunar Archive`;
