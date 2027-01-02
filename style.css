@@ -71,7 +71,7 @@ header p {
   font-weight: 700 !important;
   font-size: 1.1rem;
   border: 1px solid #444;
-  width: 50%;
+  width: 40%;
   opacity: 0;
   animation: slideDownFadeIn 0.5s ease-out forwards;
   overflow-inline: clip;
@@ -192,7 +192,7 @@ footer {
   flex-direction: column;
   gap: 8px;
   box-sizing: border-box;
-  width: calc(50% + 42px);
+  width: calc(40% + 42px);
   margin: 16px auto 0;
 }
 
@@ -277,6 +277,9 @@ footer {
     font-size: 1rem;
     padding: 16px 18px;
     width: 50%;
+  }
+  #presence {
+    width: calc(50% + 42px);
   }
 }
 
