@@ -164,6 +164,9 @@ footer {
 .link-card:nth-of-type(8) {
   animation-delay: 1.8s;
 }
+.link-card:nth-of-type(9) {
+  animation-delay: 2s;
+}
 
 #presence {
   display: flex;
