@@ -59,6 +59,7 @@ header p {
   grid-template-columns: auto 1fr;
   align-items: center;
   text-align: center;
+  gap: 12px;
   background: linear-gradient(180deg, #bb86fc, #1e1e1e, #1e1e1e 50%);
   background-size: 100% 450%;
   background-position: 0% 100%;
